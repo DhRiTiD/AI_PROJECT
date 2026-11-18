@@ -1,0 +1,7 @@
+source "/home/dhritid/.espressif/v5.5.6/esp-idf/components/bootloader/Kconfig.projbuild"
+source "/home/dhritid/.espressif/v5.5.6/esp-idf/components/esp_app_format/Kconfig.projbuild"
+source "/home/dhritid/.espressif/v5.5.6/esp-idf/components/esp_rom/Kconfig.projbuild"
+source "/home/dhritid/.espressif/v5.5.6/esp-idf/components/esptool_py/Kconfig.projbuild"
+source "/home/dhritid/.espressif/v5.5.6/esp-idf/components/partition_table/Kconfig.projbuild"
+source "/home/dhritid/AI_PROJECT/person_detection/main/Kconfig.projbuild"
+source "/home/dhritid/AI_PROJECT/person_detection/managed_components/espressif__esp-nn/Kconfig.projbuild"

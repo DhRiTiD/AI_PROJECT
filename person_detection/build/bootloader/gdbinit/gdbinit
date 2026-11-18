@@ -1,0 +1,2 @@
+source /home/dhritid/AI_PROJECT/person_detection/build/bootloader/gdbinit/symbols
+source /home/dhritid/AI_PROJECT/person_detection/build/bootloader/gdbinit/connect

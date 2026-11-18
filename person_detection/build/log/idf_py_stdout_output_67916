@@ -1,0 +1,145 @@
+Command: /home/dhritid/.espressif/tools/python/v5.5.6/venv/bin/python /home/dhritid/.espressif/v5.5.6/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/dhritid/AI_PROJECT/person_detection/build/person_detection.elf /home/dhritid/AI_PROJECT/person_detection/build/bootloader/bootloader.elf -m '/home/dhritid/.espressif/tools/python/v5.5.6/venv/bin/python' '/home/dhritid/.espressif/v5.5.6/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:6504
+load:0x40078000,len:16752
+load:0x40080400,len:4304
+entry 0x4008065c
+[0;32mI (27) boot: ESP-IDF v5.5.6 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 13 2026 21:03:02[0m
+[0;32mI (28) boot: chip revision: v3.1[0m
+[0;32mI (29) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 80MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : QIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (66) boot:  2 factory          factory app      00 00 00010000 00180000[0m
+[0;32mI (72) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=5c2d4h (377556) map[0m
+[0;32mI (176) esp_image: segment 1: paddr=0006c2fc vaddr=3ffb0000 size=03924h ( 14628) load[0m
+[0;32mI (181) esp_image: segment 2: paddr=0006fc28 vaddr=40080000 size=003f0h (  1008) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00070020 vaddr=400d0020 size=2e7d0h (190416) map[0m
+[0;32mI (236) esp_image: segment 4: paddr=0009e7f8 vaddr=400803f0 size=0f53ch ( 62780) load[0m
+[0;32mI (256) esp_image: segment 5: paddr=000add3c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (264) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (271) quad_psram: This chip is ESP32-D0WD[0m
+[0;32mI (271) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (271) esp_psram: Speed: 80MHz[0m
+[0;32mI (271) esp_psram: PSRAM initialized, cache is in low/high (2-core) mode.[0m
+[0;33mW (279) esp_psram: Virtual address not enough for PSRAM, map as much as we can. 4MB is mapped[0m
+[0;32mI (287) cpu_start: Multicore app[0m
+[0;32mI (757) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (764) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (764) cpu_start: Pro cpu start user code[0m
+[0;32mI (765) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (766) app_init: Application information:[0m
+[0;32mI (770) app_init: Project name:     person_detection[0m
+[0;32mI (775) app_init: App version:      1[0m
+[0;32mI (778) app_init: Compile time:     Nov 13 2026 21:02:41[0m
+[0;32mI (783) app_init: ELF file SHA256:  0394f5aa0...[0m
+[0;32mI (788) app_init: ESP-IDF:          v5.5.6[0m
+[0;32mI (792) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (795) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (799) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (803) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (809) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (815) heap_init: At 3FFB4E38 len 0002B1C8 (172 KiB): DRAM[0m
+[0;32mI (820) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (825) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (831) heap_init: At 4008F92C len 000106D4 (65 KiB): IRAM[0m
+[0;32mI (836) esp_psram: Adding pool of 4096K of PSRAM memory to heap allocator[0m
+[0;32mI (843) spi_flash: detected chip: generic[0m
+[0;32mI (846) spi_flash: flash io: qio[0m
+[0;32mI (850) main_task: Started on CPU0[0m
+[0;32mI (850) main_task: Calling app_main()[0m
+[0;32mI (870) cam_hal: cam init ok[0m
+[0;32mI (870) sccb-ng: pin_sda 18 pin_scl 23[0m
+[0;32mI (870) sccb-ng: sccb_i2c_port=1[0m
+[0;33mW (880) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (880) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (880) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (890) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (900) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (900) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (910) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (910) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (920) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (930) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (930) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (940) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (950) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (950) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (960) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (960) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (970) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (980) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (980) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (990) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (1000) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (1000) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (1010) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (1020) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (1020) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (1030) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (1040) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (1040) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (1050) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (1060) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (1060) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (1070) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (1080) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (1080) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (1090) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (1090) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (1100) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (1110) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (1120) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (1120) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (1130) i2c.common: GPIO 18 is not usable, maybe conflict with others[0m
+[0;33mW (1140) i2c.common: GPIO 23 is not usable, maybe conflict with others[0m
+[1;31mE (1140) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (1150) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1160) camera: Camera probe failed with error 0x105(ESP_ERR_NOT_FOUND)[0m
+[1;31mE (1160) app_camera: Camera init failed with error 0x105[0m
+Camera init failed
+
+InitCamera failed
+
+[1;31mE (1170) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:9%, no person score 91%
+[1;31mE (1690) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:30%, no person score 70%
+[1;31mE (2200) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:86%, no person score 14%
+[1;31mE (2710) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:90%, no person score 10%
+[1;31mE (3220) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:90%, no person score 10%
+[1;31mE (3730) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:91%, no person score 9%
+[1;31mE (4240) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:92%, no person score 8%
+[1;31mE (4750) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:91%, no person score 9%
+[1;31mE (5260) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:92%, no person score 8%
+[1;31mE (5770) app_camera: Camera capture failed[0m
+Image capture failed.
+person score:92%, no person score 8%
+[1;31mE (6280) app_camera: Camera capture failed[0m
+Image capture failed.

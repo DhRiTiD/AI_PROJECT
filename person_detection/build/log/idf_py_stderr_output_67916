@@ -1,0 +1,6 @@
+Command: /home/dhritid/.espressif/tools/python/v5.5.6/venv/bin/python /home/dhritid/.espressif/v5.5.6/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/dhritid/AI_PROJECT/person_detection/build/person_detection.elf /home/dhritid/AI_PROJECT/person_detection/build/bootloader/bootloader.elf -m '/home/dhritid/.espressif/tools/python/v5.5.6/venv/bin/python' '/home/dhritid/.espressif/v5.5.6/esp-idf/tools/idf.py'
+--- esp-idf-monitor 1.10.0 on /dev/ttyUSB0 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x40080400: _invalid_pc_placeholder at /home/dhritid/.espressif/v5.5.6/esp-idf/components/xtensa/xtensa_vectors.S:2259
+--- 0x4008065c: call_start_cpu0 at /home/dhritid/.espressif/v5.5.6/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+
